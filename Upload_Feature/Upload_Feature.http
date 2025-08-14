@@ -1,0 +1,6 @@
+@Upload_Feature_HostAddress = http://localhost:5212
+
+GET {{Upload_Feature_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,113 @@
+[
+  {
+    "ContainingType": "AssignmentFinal.Controllers.DepartmentController",
+    "Method": "AddDepartment",
+    "RelativePath": "api/adddepartment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "department",
+        "Type": "AssignmentFinal.Models.DepartmentModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AssignmentFinal.Controllers.DepartmentController",
+    "Method": "DeleteDepartment",
+    "RelativePath": "api/deletedepartment",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AssignmentFinal.Controllers.DepartmentController",
+    "Method": "GetDepartments",
+    "RelativePath": "api/displayalldepartment",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AssignmentFinal.Controllers.DepartmentController",
+    "Method": "GetDepartmentById",
+    "RelativePath": "api/displayalldepartmentbyid/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AssignmentFinal.Controllers.DepartmentController",
+    "Method": "UpdateDepartment",
+    "RelativePath": "api/updatedepartment/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "department",
+        "Type": "AssignmentFinal.Models.DepartmentModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AssignmentFinal.Controllers.EmployeeController",
+    "Method": "CreateEmployee",
+    "RelativePath": "employee/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "employee",
+        "Type": "AssignmentFinal.Models.EmployeesModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AssignmentFinal.Controllers.EmployeeController",
+    "Method": "Login",
+    "RelativePath": "employee/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loginRequest",
+        "Type": "Microsoft.AspNetCore.Identity.Data.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

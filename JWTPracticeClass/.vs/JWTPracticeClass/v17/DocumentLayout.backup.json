@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\JWTPracticeClass\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46C8E6BB-7D3A-4C6C-8041-559F219D2B0A}|JWTPracticeClass.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\jwtpracticeclass\\migrations\\20250407055938_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46C8E6BB-7D3A-4C6C-8041-559F219D2B0A}|JWTPracticeClass.csproj|solutionrelative:migrations\\20250407055938_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C8E6BB-7D3A-4C6C-8041-559F219D2B0A}|JWTPracticeClass.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\jwtpracticeclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46C8E6BB-7D3A-4C6C-8041-559F219D2B0A}|JWTPracticeClass.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C8E6BB-7D3A-4C6C-8041-559F219D2B0A}|JWTPracticeClass.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\jwtpracticeclass\\dataaccesslayer\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46C8E6BB-7D3A-4C6C-8041-559F219D2B0A}|JWTPracticeClass.csproj|solutionrelative:dataaccesslayer\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C8E6BB-7D3A-4C6C-8041-559F219D2B0A}|JWTPracticeClass.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\jwtpracticeclass\\jwtpracticeclass.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{46C8E6BB-7D3A-4C6C-8041-559F219D2B0A}|JWTPracticeClass.csproj|solutionrelative:jwtpracticeclass.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46C8E6BB-7D3A-4C6C-8041-559F219D2B0A}|JWTPracticeClass.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\jwtpracticeclass\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{46C8E6BB-7D3A-4C6C-8041-559F219D2B0A}|JWTPracticeClass.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250407055938_init.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\JWTPracticeClass\\Migrations\\20250407055938_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250407055938_init.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\JWTPracticeClass\\Migrations\\20250407055938_init.cs",
+              "RelativeToolTip": "Migrations\\20250407055938_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T05:59:38.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\JWTPracticeClass\\DataAccessLayer\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\JWTPracticeClass\\DataAccessLayer\\AppDBContext.cs",
+              "RelativeToolTip": "DataAccessLayer\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T05:53:03.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\JWTPracticeClass\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\JWTPracticeClass\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAB8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T05:49:35.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\JWTPracticeClass\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\JWTPracticeClass\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-07T05:48:48.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JWTPracticeClass",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\JWTPracticeClass\\JWTPracticeClass.csproj",
+              "RelativeDocumentMoniker": "JWTPracticeClass.csproj",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\JWTPracticeClass\\JWTPracticeClass.csproj",
+              "RelativeToolTip": "JWTPracticeClass.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-07T05:46:17.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

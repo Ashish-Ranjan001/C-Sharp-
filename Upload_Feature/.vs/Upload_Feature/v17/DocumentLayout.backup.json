@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\Upload_Feature\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A89CBE-9182-4AE3-BFB4-AE5DF36F6169}|Upload_Feature.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\upload_feature\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8A89CBE-9182-4AE3-BFB4-AE5DF36F6169}|Upload_Feature.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A89CBE-9182-4AE3-BFB4-AE5DF36F6169}|Upload_Feature.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\upload_feature\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8A89CBE-9182-4AE3-BFB4-AE5DF36F6169}|Upload_Feature.csproj|solutionrelative:models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A89CBE-9182-4AE3-BFB4-AE5DF36F6169}|Upload_Feature.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\upload_feature\\upload_feature.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C8A89CBE-9182-4AE3-BFB4-AE5DF36F6169}|Upload_Feature.csproj|solutionrelative:upload_feature.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\Upload_Feature\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\Upload_Feature\\Controllers\\UserController.cs*",
+              "RelativeToolTip": "Controllers\\UserController.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA7wBkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T21:05:07.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\Upload_Feature\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "Models\\UserModel.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\Upload_Feature\\Models\\UserModel.cs",
+              "RelativeToolTip": "Models\\UserModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-12T20:54:06.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Upload_Feature",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\Upload_Feature\\Upload_Feature.csproj",
+              "RelativeDocumentMoniker": "Upload_Feature.csproj",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\Upload_Feature\\Upload_Feature.csproj",
+              "RelativeToolTip": "Upload_Feature.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-12T20:53:34.759Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\TestingCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F293029-CF31-49B0-8950-5C35177FB7FB}|..\\TestProject1\\TestProject1.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\testproject1\\testcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F293029-CF31-49B0-8950-5C35177FB7FB}|..\\TestProject1\\TestProject1.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\testproject1\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{422B085A-516D-455E-BD70-B77E63A4DCB3}|TestingCalculator.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\testingcalculator\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{422B085A-516D-455E-BD70-B77E63A4DCB3}|TestingCalculator.csproj|solutionrelative:calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\TestProject1\\TestCalculator.cs",
+              "RelativeDocumentMoniker": "..\\TestProject1\\TestCalculator.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\TestProject1\\TestCalculator.cs",
+              "RelativeToolTip": "..\\TestProject1\\TestCalculator.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwCEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T09:43:56.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\TestProject1\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "..\\TestProject1\\MSTestSettings.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\TestProject1\\MSTestSettings.cs",
+              "RelativeToolTip": "..\\TestProject1\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T09:43:26.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\TestingCalculator\\Calculator.cs",
+              "RelativeDocumentMoniker": "Calculator.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\TestingCalculator\\Calculator.cs",
+              "RelativeToolTip": "Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T09:39:23.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

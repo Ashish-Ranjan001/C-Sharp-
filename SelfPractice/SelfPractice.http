@@ -1,0 +1,6 @@
+@SelfPractice_HostAddress = http://localhost:5253
+
+GET {{SelfPractice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

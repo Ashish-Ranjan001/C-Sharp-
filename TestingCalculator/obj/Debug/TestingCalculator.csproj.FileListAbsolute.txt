@@ -1,0 +1,6 @@
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\TestingCalculator\bin\Debug\TestingCalculator.dll
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\TestingCalculator\bin\Debug\TestingCalculator.pdb
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\TestingCalculator\obj\Debug\TestingCalculator.csproj.AssemblyReference.cache
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\TestingCalculator\obj\Debug\TestingCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\TestingCalculator\obj\Debug\TestingCalculator.dll
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\TestingCalculator\obj\Debug\TestingCalculator.pdb

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "lhhBaKh2R0JKJZhc6X9wpK63nRL+BO1rQyruJtmBjxw=",
+  "Source": "ApiCalling",
+  "BasePath": "_content/ApiCalling",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

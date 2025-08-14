@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\googlecloud\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|solutionrelative:controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\googlecloud\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\googlecloud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\googlecloud\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|solutionrelative:views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\googlecloud\\googlecloud.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|solutionrelative:googlecloud.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\googlecloud\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|solutionrelative:models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\googlecloud\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|solutionrelative:models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\googlecloud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\googlecloud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ABFB023E-EC51-43D0-A12E-EEDA5A345BE1}|GoogleCloud.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-07T10:21:06.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwB0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-07T10:12:05.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Models\\LoginModel.cs",
+              "RelativeToolTip": "Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T10:08:09.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "Models\\UserModel.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Models\\UserModel.cs",
+              "RelativeToolTip": "Models\\UserModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwA4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T10:07:21.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Controllers\\LoginController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAUwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T10:00:56.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:58:48.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T09:53:06.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GoogleCloud",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\GoogleCloud.csproj",
+              "RelativeDocumentMoniker": "GoogleCloud.csproj",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\GoogleCloud.csproj",
+              "RelativeToolTip": "GoogleCloud.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-07T09:39:51.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\GoogleCloud\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-07T09:50:38.526Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

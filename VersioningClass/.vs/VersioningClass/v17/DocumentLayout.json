@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\VersioningClass\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EBB7747-48DF-400E-AF30-68ABF29F0857}|VersioningClass.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\versioningclass\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EBB7747-48DF-400E-AF30-68ABF29F0857}|VersioningClass.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EBB7747-48DF-400E-AF30-68ABF29F0857}|VersioningClass.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\versioningclass\\controllers\\employeev1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EBB7747-48DF-400E-AF30-68ABF29F0857}|VersioningClass.csproj|solutionrelative:controllers\\employeev1controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EBB7747-48DF-400E-AF30-68ABF29F0857}|VersioningClass.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\versioningclass\\controllers\\employeev2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EBB7747-48DF-400E-AF30-68ABF29F0857}|VersioningClass.csproj|solutionrelative:controllers\\employeev2controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EBB7747-48DF-400E-AF30-68ABF29F0857}|VersioningClass.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\versioningclass\\versioningclass.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2EBB7747-48DF-400E-AF30-68ABF29F0857}|VersioningClass.csproj|solutionrelative:versioningclass.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeV2Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\VersioningClass\\Controllers\\EmployeeV2Controller.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeV2Controller.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\VersioningClass\\Controllers\\EmployeeV2Controller.cs",
+              "RelativeToolTip": "Controllers\\EmployeeV2Controller.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T09:59:45.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeV1Controller.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\VersioningClass\\Controllers\\EmployeeV1Controller.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeV1Controller.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\VersioningClass\\Controllers\\EmployeeV1Controller.cs",
+              "RelativeToolTip": "Controllers\\EmployeeV1Controller.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T09:58:36.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VersioningClass",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\VersioningClass\\VersioningClass.csproj",
+              "RelativeDocumentMoniker": "VersioningClass.csproj",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\VersioningClass\\VersioningClass.csproj",
+              "RelativeToolTip": "VersioningClass.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-03T09:44:18.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\VersioningClass\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\VersioningClass\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T09:43:05.833Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

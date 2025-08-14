@@ -1,0 +1,38 @@
+[
+  {
+    "ContainingType": "CarControllerPractice.Controllers.CarsController",
+    "Method": "GetCarById",
+    "RelativePath": "api/Cars/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CarControllerPractice.Controllers.CarsController",
+    "Method": "GetAllCars",
+    "RelativePath": "api/Cars/Ashish",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CarControllerPractice.Controllers.CarsController",
+    "Method": "GetCarById",
+    "RelativePath": "api/Cars/Ranjan",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,557 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:controllers\\registercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\modals\\registerdbmodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:modals\\registerdbmodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\dataaccesslayer\\selfdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:dataaccesslayer\\selfdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\repsitory\\registerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:repsitory\\registerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\repsitory\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:repsitory\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\repsitory\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:repsitory\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\automapper\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:automapper\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\repsitory\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:repsitory\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\modals\\productdbmodals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:modals\\productdbmodals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\repsitory\\iregisterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:repsitory\\iregisterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\modals\\productuimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:modals\\productuimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\controllers\\userrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:controllers\\userrolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\repsitory\\ilogininterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:repsitory\\ilogininterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\modals\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:modals\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\selfpractice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:selfpractice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\modals\\registeruimodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:modals\\registeruimodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Migrations\\20250409071105_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250409071105_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Migrations\\20250409051834_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250409051834_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Migrations\\20250403133217_Register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250403133217_Register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Controllers\\RegisterController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Deleteinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Models\\RegisterModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\CallingApi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|c:\\users\\ashish.ranjan\\desktop\\itc_csharp\\selfpractice\\migrations\\20250409072013_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAAF02A1-E163-43A3-A87F-92F09B081E1E}|SelfPractice.csproj|solutionrelative:migrations\\20250409072013_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T13:46:39.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T06:07:48.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SelfDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\DataAccessLayer\\SelfDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\SelfDbContext.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\DataAccessLayer\\SelfDbContext.cs",
+              "RelativeToolTip": "DataAccessLayer\\SelfDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwAoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T13:29:58.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-03T14:12:31.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterDBModal.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Modals\\RegisterDBModal.cs",
+              "RelativeDocumentMoniker": "Modals\\RegisterDBModal.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Modals\\RegisterDBModal.cs",
+              "RelativeToolTip": "Modals\\RegisterDBModal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T13:17:34.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RegisterController.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "Controllers\\RegisterController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowDsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T14:22:27.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\RegisterRepository.cs",
+              "RelativeDocumentMoniker": "Repsitory\\RegisterRepository.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\RegisterRepository.cs",
+              "RelativeToolTip": "Repsitory\\RegisterRepository.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwDIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T13:37:09.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T06:03:22.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Repsitory\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\IProductRepository.cs",
+              "RelativeToolTip": "Repsitory\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T11:40:28.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\LoginRepository.cs",
+              "RelativeDocumentMoniker": "Repsitory\\LoginRepository.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\LoginRepository.cs",
+              "RelativeToolTip": "Repsitory\\LoginRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T11:08:59.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Mapper.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Automapper\\Mapper.cs",
+              "RelativeDocumentMoniker": "Automapper\\Mapper.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Automapper\\Mapper.cs",
+              "RelativeToolTip": "Automapper\\Mapper.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T13:55:49.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Repsitory\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\ProductRepository.cs",
+              "RelativeToolTip": "Repsitory\\ProductRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowB0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T11:47:51.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductDBModals.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Modals\\ProductDBModals.cs",
+              "RelativeDocumentMoniker": "Modals\\ProductDBModals.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Modals\\ProductDBModals.cs",
+              "RelativeToolTip": "Modals\\ProductDBModals.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA5wA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T13:25:54.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IRegisterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\IRegisterRepository.cs",
+              "RelativeDocumentMoniker": "Repsitory\\IRegisterRepository.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\IRegisterRepository.cs",
+              "RelativeToolTip": "Repsitory\\IRegisterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T13:34:41.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserRoleController.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Controllers\\UserRoleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserRoleController.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Controllers\\UserRoleController.cs",
+              "RelativeToolTip": "Controllers\\UserRoleController.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T07:52:17.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductUIModel.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Modals\\ProductUIModel.cs",
+              "RelativeDocumentMoniker": "Modals\\ProductUIModel.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Modals\\ProductUIModel.cs",
+              "RelativeToolTip": "Modals\\ProductUIModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T13:29:18.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ILoginInterface.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\ILoginInterface.cs",
+              "RelativeDocumentMoniker": "Repsitory\\ILoginInterface.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Repsitory\\ILoginInterface.cs",
+              "RelativeToolTip": "Repsitory\\ILoginInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-04T10:58:16.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Modals\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Modals\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Modals\\LoginModel.cs",
+              "RelativeToolTip": "Modals\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T13:24:30.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SelfPractice.csproj",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\SelfPractice.csproj",
+              "RelativeDocumentMoniker": "SelfPractice.csproj",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\SelfPractice.csproj",
+              "RelativeToolTip": "SelfPractice.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-03T13:55:26.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegisterUIModal.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Modals\\RegisterUIModal.cs",
+              "RelativeDocumentMoniker": "Modals\\RegisterUIModal.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Modals\\RegisterUIModal.cs",
+              "RelativeToolTip": "Modals\\RegisterUIModal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T13:22:03.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250409071105_init.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Migrations\\20250409071105_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250409071105_init.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Migrations\\20250409071105_init.cs",
+              "RelativeToolTip": "Migrations\\20250409071105_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T07:11:06.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20250409072013_init.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Migrations\\20250409072013_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250409072013_init.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Migrations\\20250409072013_init.cs",
+              "RelativeToolTip": "Migrations\\20250409072013_init.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAADwvz4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T07:20:13.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20250409051834_init.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Migrations\\20250409051834_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250409051834_init.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Migrations\\20250409051834_init.cs",
+              "RelativeToolTip": "Migrations\\20250409051834_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-09T05:18:34.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Deleteinfo.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Deleteinfo.cshtml",
+              "RelativeDocumentMoniker": "..\\CallingApi\\Views\\Register\\Deleteinfo.cshtml",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Deleteinfo.cshtml",
+              "RelativeToolTip": "..\\CallingApi\\Views\\Register\\Deleteinfo.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-08T11:43:44.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Delete.cshtml",
+              "RelativeDocumentMoniker": "..\\CallingApi\\Views\\Register\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Delete.cshtml",
+              "RelativeToolTip": "..\\CallingApi\\Views\\Register\\Delete.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-08T10:56:18.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Program.cs",
+              "RelativeDocumentMoniker": "..\\CallingApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Program.cs",
+              "RelativeToolTip": "..\\CallingApi\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T10:12:32.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RegisterController.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Controllers\\RegisterController.cs",
+              "RelativeDocumentMoniker": "..\\CallingApi\\Controllers\\RegisterController.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Controllers\\RegisterController.cs",
+              "RelativeToolTip": "..\\CallingApi\\Controllers\\RegisterController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T10:03:56.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "..\\CallingApi\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "..\\CallingApi\\Controllers\\HomeController.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T10:01:44.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RegisterModel.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Models\\RegisterModel.cs",
+              "RelativeDocumentMoniker": "..\\CallingApi\\Models\\RegisterModel.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Models\\RegisterModel.cs",
+              "RelativeToolTip": "..\\CallingApi\\Models\\RegisterModel.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-08T09:58:54.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\CallingApi\\Views\\Register\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Index.cshtml",
+              "RelativeToolTip": "..\\CallingApi\\Views\\Register\\Index.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-08T10:09:23.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Details.cshtml",
+              "RelativeDocumentMoniker": "..\\CallingApi\\Views\\Register\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Details.cshtml",
+              "RelativeToolTip": "..\\CallingApi\\Views\\Register\\Details.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-08T10:34:19.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Edit.cshtml",
+              "RelativeDocumentMoniker": "..\\CallingApi\\Views\\Register\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\Views\\Register\\Edit.cshtml",
+              "RelativeToolTip": "..\\CallingApi\\Views\\Register\\Edit.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-08T10:47:40.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CallingApi.csproj",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\CallingApi.csproj",
+              "RelativeDocumentMoniker": "..\\CallingApi\\CallingApi.csproj",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\CallingApi\\CallingApi.csproj",
+              "RelativeToolTip": "..\\CallingApi\\CallingApi.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-08T09:54:53.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20250403133217_Register.cs",
+              "DocumentMoniker": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Migrations\\20250403133217_Register.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250403133217_Register.cs",
+              "ToolTip": "C:\\Users\\Ashish.Ranjan\\Desktop\\ITC_CSharp\\SelfPractice\\Migrations\\20250403133217_Register.cs",
+              "RelativeToolTip": "Migrations\\20250403133217_Register.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T13:32:17.609Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

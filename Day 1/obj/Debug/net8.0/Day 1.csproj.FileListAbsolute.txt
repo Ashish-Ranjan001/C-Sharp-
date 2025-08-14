@@ -1,0 +1,14 @@
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\bin\Debug\net8.0\Day 1.exe
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\bin\Debug\net8.0\Day 1.deps.json
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\bin\Debug\net8.0\Day 1.runtimeconfig.json
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\bin\Debug\net8.0\Day 1.dll
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\bin\Debug\net8.0\Day 1.pdb
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\obj\Debug\net8.0\Day 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\obj\Debug\net8.0\Day 1.AssemblyInfoInputs.cache
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\obj\Debug\net8.0\Day 1.AssemblyInfo.cs
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\obj\Debug\net8.0\Day 1.csproj.CoreCompileInputs.cache
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\obj\Debug\net8.0\Day 1.dll
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\obj\Debug\net8.0\refint\Day 1.dll
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\obj\Debug\net8.0\Day 1.pdb
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\obj\Debug\net8.0\Day 1.genruntimeconfig.cache
+C:\Users\Ashish.Ranjan\Desktop\ITC_CSharp\Day 1\obj\Debug\net8.0\ref\Day 1.dll

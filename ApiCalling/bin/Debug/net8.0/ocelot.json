@@ -1,0 +1,103 @@
+{
+    "GlobalConfiguration": {
+        "BaseUrl": "https://localhost:7265"
+    },
+    "Routes": [
+        {
+            "UpstreamPathTemplate": "/apigateway/displayalldepartment",
+            "UpstreamHttpMethod": [ "Get" ],
+            "RateLimitOptions": {
+                "ClientWhitelist": [],
+                "EnableRateLimiting": true,
+                "Period": "5s",
+                "PeriodTimespan": 10,
+                "Limit": 2
+            },
+            "DownstreamPathTemplate": "/api/displayalldepartment",
+            "DownstreamScheme": "https",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7265
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/apigateway/displayalldepartmentbyid/{id}",
+            "UpstreamHttpMethod": [ "Get" ],
+            "FileCacheOptions": { "TtlSeconds": 30 },
+            "DownstreamPathTemplate": "/api/displayalldepartmentbyid/{id}",
+            "DownstreamScheme": "https",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7265
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/apigateway/adddepartment",
+            "UpstreamHttpMethod": [ "Post" ],
+            "DownstreamPathTemplate": "/api/adddepartment",
+            "DownstreamScheme": "https",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7265
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/apigateway/deletedepartment",
+            "UpstreamHttpMethod": [ "Delete" ],
+            "DownstreamPathTemplate": "/api/deletedepartment",
+            "DownstreamScheme": "https",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7265
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/apigateway/updatedepartment",
+            "UpstreamHttpMethod": [ "Put" ],
+            "DownstreamPathTemplate": "/api/updatedepartment",
+            "DownstreamScheme": "https",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7265
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/apigateway/employee/create",
+            "UpstreamHttpMethod": [ "Post" ],
+            "DownstreamPathTemplate": "/employee/create",
+            "DownstreamScheme": "https",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7265
+                }
+            ]
+        },
+        {
+            "UpstreamPathTemplate": "/apigateway/employee/login",
+            "UpstreamHttpMethod": [ "Post" ],
+            "AuthenticationOptions": {
+                "AuthenticationProviderKey": "Bearer",
+                "AllowedScopes": []
+            },
+            "DownstreamPathTemplate": "/employee/login",
+            "DownstreamScheme": "https",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 7265
+                }
+            ]
+        }
+    ]
+}

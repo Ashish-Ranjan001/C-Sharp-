@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+@if (Context.User.Identity.IsAuthenticated)
+{
+    <br />
+    <h3> Welcome: @User.Identity.Name</h3>
+    <br />
+    <a asp-controller="Login" asp-action="LogOut" class="btn btn-danger">LogOut</a>
+}
+
