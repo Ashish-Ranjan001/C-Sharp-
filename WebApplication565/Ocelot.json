@@ -1,0 +1,30 @@
+{
+
+    "GlobalConfiguration": {
+        "BaseUrl": "https://localhost:7211"
+    },
+    "Routes": [
+        {
+            //https://localhost:7211/apigateway/CarsGetAll
+            "UpstreamPathTemplate": "/apigateway/CarsGetAll",
+            "UpstreamHttpMethod": [ "Get" ,"Post"],
+          
+            "RateLimitOptions": {
+                "ClientWhitelist": [],
+                "DownstreamHostAndPorts": [
+                    {
+                        "Host": "localhost",
+                        "Port": 7260
+                    }
+                ],
+                ////https://localhost:7260/api/Cars
+                "DownstreamPathTemplate": "/api/Cars",
+                "DownstreamScheme": "https",
+                "EnableRateLimiting": true,
+                "Limit": 1,
+                "Period": "5s",
+                "PeriodTimespan": 1
+            }
+        }
+    ]
+}
